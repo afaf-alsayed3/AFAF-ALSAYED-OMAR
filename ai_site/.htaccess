@@ -1,0 +1,9 @@
+# منع عرض قائمة ملفات المجلد
+Options -Indexes
+DirectoryIndex index.php
+# حجب مجلد git والملفات المخفية
+RedirectMatch 404 /\.
+# حجب ملفات الشرح عن المتصفح
+<FilesMatch "\.md$">
+    Require all denied
+</FilesMatch>

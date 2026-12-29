@@ -1,0 +1,23 @@
+/* الألوان: غيّرها من هنا */
+body { --bg:#f7f9f9; --ink:#17282d; --main:#0d5c63; --soft:#dfecec; --gold:#e0a100;
+       margin:0; background:var(--bg); color:var(--ink); font:18px/1.9 "Segoe UI",Tahoma,sans-serif; }
+body.dark { --bg:#102025; --ink:#e3eeee; --main:#6fc6c4; --soft:#1d353b; }
+header { padding:40px 20px; text-align:center; border-bottom:6px solid var(--gold); background:var(--soft); }
+.layout { display:flex; gap:32px; max-width:1100px; margin:auto; padding:24px 16px; }
+nav { width:240px; flex-shrink:0; align-self:flex-start; position:sticky; top:12px; display:flex; flex-direction:column; gap:6px; }
+main { flex:1; min-width:0; }
+input, textarea, button { font:inherit; color:inherit; background:var(--bg); border:1px solid var(--main); border-radius:6px; padding:6px 10px; }
+button { cursor:pointer; }
+button:hover { background:var(--soft); }
+h1, h2, h3, a { color:var(--main); line-height:1.5; }
+h1 { border-bottom:2px solid var(--gold); }
+table { display:block; overflow-x:auto; border-collapse:collapse; }
+td, th { border:1px solid var(--main); padding:8px; }
+img { max-width:100%; }
+a, pre { overflow-wrap:anywhere; white-space:pre-wrap; }
+form { display:flex; flex-direction:column; gap:10px; }
+label input, label textarea { display:block; width:100%; box-sizing:border-box; }
+article { border-right:4px solid var(--gold); padding:0 12px; margin-top:16px; overflow-wrap:anywhere; }
+.trap { position:absolute; left:-9999px; }
+[hidden] { display:none !important; }
+@media (max-width:750px) { .layout { flex-direction:column; } nav { position:static; width:100%; } }
